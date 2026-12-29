@@ -13,7 +13,7 @@ auth, quick start, and every public operation available in the client.
 | **Platform API**          | [Inbox](https://1msg.io/docs/reference/inbox) and [Campaigns](https://1msg.io/docs/reference/campaigns) |
 | **Platform**              | [platform.1msg.io](https://platform.1msg.io/)                                                           |
 | **Support**               | support@1msg.io                                                                                         |
-| **OpenAPI version**       | 2.0.0                                                                                     |
+| **OpenAPI version**       | 2.1.0                                                                                     |
 | **Operations**            | 63                                                                                          |
 | **AI agent guide**        | [AGENTS.md](./AGENTS.md)                                                                                |
 
@@ -25,7 +25,7 @@ Inbox and Campaigns ship in this package as `PlatformClient` (Bearer API key, no
 
 ```bash
 composer config repositories.1msg vcs https://github.com/1msg/1msg-sdk-php
-composer require 1msg/sdk:^2.0.3
+composer require 1msg/sdk:^2.1.0
 ```
 
 ## Requirements
